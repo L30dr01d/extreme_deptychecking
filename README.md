@@ -8,7 +8,7 @@ This repository presents design patterns representing these trade-offs,
 featuring minimal examples, benchmarks, and some practical rules and debugging tips.
 Also there are some examples of specification development details.
 
-[https://l3odr0id.github.io/extreme_deptychecking/](https://l3odr0id.github.io/extreme_deptychecking/)
+[https://l30dr01d.github.io/extreme_deptychecking/](https://l30dr01d.github.io/extreme_deptychecking/)
 
 ## Notes
 
